@@ -1,0 +1,92 @@
+:root {
+  --verde: #2d6a4f;
+  --verde-oscuro: #1b4332;
+  --verde-claro: #d8f3dc;
+  --crema: #f4f9f4;
+  --texto: #1b4332;
+  --acento: #b55a1a;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--crema);
+  color: var(--texto);
+  margin: 0;
+  line-height: 1.6;
+}
+
+header {
+  background: var(--verde);
+  color: white;
+  text-align: center;
+  padding: 2rem;
+}
+
+nav {
+  background: var(--verde-oscuro);
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 0.8rem;
+}
+
+nav a { color: #a7f3d0; text-decoration: none; font-size: 0.9rem; }
+
+.container { max-width: 900px; margin: auto; padding: 2rem; }
+
+/* SECCIÓN ANATOMÍA */
+.anatomia-container {
+  display: flex;
+  background: white;
+  border-radius: 14px;
+  padding: 20px;
+  gap: 20px;
+  flex-wrap: wrap;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.anatomia-svg { flex: 1; min-width: 250px; text-align: center; }
+
+.organo-interactivo {
+  fill: var(--acento);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.organo-interactivo:hover {
+  fill: var(--verde);
+  filter: drop-shadow(0 0 8px var(--verde));
+}
+
+.info-panel {
+  flex: 1.5;
+  background: var(--crema);
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px dashed var(--verde);
+}
+
+.info-box {
+  background: white;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border-left: 4px solid var(--acento);
+}
+
+/* BOTONES Y OTROS */
+.btn-verde {
+  background: var(--verde);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  background: var(--verde-oscuro);
+  color: white;
+}
